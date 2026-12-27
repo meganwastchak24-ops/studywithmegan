@@ -770,12 +770,10 @@ footer p {
 }
 
 .reviews-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
+    columns: 3;
+    column-gap: 24px;
     max-width: 1300px;
     margin: 0 auto;
-    align-items: start;
 }
 
 .review-card {
@@ -784,6 +782,8 @@ footer p {
     border-radius: 20px;
     border: 1px solid #eee9f3;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    break-inside: avoid;
+    margin-bottom: 24px;
 }
 
 .review-quote {
@@ -811,7 +811,7 @@ footer p {
 /* Make review cards fit smaller screens */
 @media (max-width: 1000px) {
     .reviews-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        columns: 2;
     }
 }
 
@@ -826,6 +826,6 @@ footer p {
     }
 
     .reviews-grid {
-        grid-template-columns: 1fr;
+        columns: 1;
     }
 }
